@@ -6117,11 +6117,14 @@ _addHandlerHideWindow() {
 // next, let's handle the upload button on the form
 // when we click it, we need to get all the data out of the form
 // the data that's already filling it comes from the the HTML as a preset for developing purposes
+// by the end, we'll remove it
 // let's create a method to handle the click on that button which is the form submission
-// we'll listen or an even right on the parent element which is the upload itself
+// we'll listen or an event right on the parent element which is the upload itself
 /*
 addHandlerUpload() {
-  this._parentElement.addEventListener('submit', function() {})
+  this._parentElement.addEventListener('submit', function(e) {
+    e.preventDefault();
+  });
 }
 */
-// by the end, we'll remove it
+// first thing in the function, as always, is to prevent default
