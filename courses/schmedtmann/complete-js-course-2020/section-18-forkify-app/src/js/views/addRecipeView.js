@@ -29,8 +29,11 @@ class AddRecipeView extends View {
 }    
 
     addHandlerUpload() {
-        this._parentElement.addEventListener('submit', function() {})
+        this._parentElement.addEventListener('submit', function(e) {
+            e.preventDefault();
+        });
     }
+
 
     _generateMarkup() {}
 }
