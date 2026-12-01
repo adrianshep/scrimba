@@ -6128,3 +6128,16 @@ addHandlerUpload() {
 }
 */
 // first thing in the function, as always, is to prevent default
+// how do we get access to all of these values?
+// we could select these orm elements one by one and read the value property of each
+// however, there's an easier way using something called form data, a modern browser API
+// we can create a new FormData and into the form data constructor we have to pass in an element that is a form
+// in this case, that form is the this kw, because we're inside a handler function and "this" points to this._parentElement, which is the upload form
+/*
+addHandlerUpload() {
+  this._parentElement.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const data = new FormData(this)
+  });
+}
+*/
