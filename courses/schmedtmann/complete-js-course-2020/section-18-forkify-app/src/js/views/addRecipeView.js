@@ -31,7 +31,7 @@ class AddRecipeView extends View {
     addHandlerUpload() {
         this._parentElement.addEventListener('submit', function(e) {
             e.preventDefault();
-            const data = new FormData(this)
+            const data = [...new FormData(this)];
         });
     }
 
@@ -39,4 +39,4 @@ class AddRecipeView extends View {
     _generateMarkup() {}
 }
 
-export default new AddRecipeView(); 
+export default new AddRecipeView();
