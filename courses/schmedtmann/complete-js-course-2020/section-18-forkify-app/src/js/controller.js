@@ -6141,3 +6141,12 @@ addHandlerUpload() {
   });
 }
 */
+// this will return a weird object we can't really use, but we can spread that object into an array with all the fields and values
+/*
+addHandlerUpload() {
+  this._parentElement.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const data = [...new FormData(this)];
+  });
+}
+*/
