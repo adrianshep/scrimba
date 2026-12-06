@@ -6154,3 +6154,8 @@ addHandlerUpload() {
 // upload it to the API, which action is just another API call
 // and API calls happen in the model, so we'll need a way of getting this data to the model
 // we'll therefore need to create a controller function which will be the handler of this event
+// let's create controlAddRecipe in the controller
+// the function here will receive the new recipe data
+/*
+const controlAddRecipe = function(newRecipe) {}
+*/
