@@ -6159,3 +6159,7 @@ addHandlerUpload() {
 /*
 const controlAddRecipe = function(newRecipe) {}
 */
+// then, at bottom of const init, we add:
+/*
+addRecipeView.addHandlerUpload(controlAddRecipe);
+*/
