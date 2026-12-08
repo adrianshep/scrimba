@@ -6163,3 +6163,14 @@ const controlAddRecipe = function(newRecipe) {}
 /*
 addRecipeView.addHandlerUpload(controlAddRecipe);
 */
+// this is the same publisher-subscriber pattern we've used before
+// in addRecipeView, we now need to accept this handler function and then call it:
+/*
+addHandlerUpload(handler) {
+  this._parentElement.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const data = [...new FormData(this)];
+    handler(data);
+  });
+}
+*/
