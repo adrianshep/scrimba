@@ -6174,3 +6174,19 @@ addHandlerUpload(handler) {
   });
 }
 */
+
+// usually, our recipe data is an object and not an array of entries
+// in JS, since ES2019, there is now a new, very handy method we can use to convert entries into an object
+// let's rename data to dataArr for data array
+// data itself is going to be object.fromEntries and then dataArray
+// this method is opposite of the entries methods on arrays, taking an array of entries and converting it to an object 
+/*
+addHandlerUpload(handler) {
+  this._parentElement.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const dataArr = [...new FormData(this)];
+    const data = Object.fromEntries(dataArr);
+    handler(data);
+  });
+}
+*/
