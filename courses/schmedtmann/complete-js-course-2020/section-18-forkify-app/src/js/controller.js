@@ -6190,3 +6190,13 @@ addHandlerUpload(handler) {
   });
 }
 */
+
+
+// Uploading a New Recipe - Part 2
+
+// we'll work on the model which be sending the recipe data to the Forkify API
+// in our model, after the bookmarks, let's create a new function and export it
+// this one will eventually make a request to the API, so it will be an async function that will receive the data for a new recipe
+/*
+export const uploadRecipe = async function(newRecipe) {}
+*/
