@@ -6200,3 +6200,12 @@ addHandlerUpload(handler) {
 /*
 export const uploadRecipe = async function(newRecipe) {}
 */
+// the first task of this function is to take the raw input data and transform it into the same format as the data we get out of the API
+// we need to put the data into one array and separate all the strings into quantity, unit, and descpription
+// if we want to create an array of ingredient, the map method is always good for creating new arrays based on existing data
+// to use map, we need an array, so let's convert the object here bck into an array
+/*
+export const uploadRecipe = async function(newRecipe) {
+  const ingredients = object.entries(newRecipe)
+}
+*/
