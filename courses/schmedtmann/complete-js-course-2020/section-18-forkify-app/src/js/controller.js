@@ -6209,3 +6209,10 @@ export const uploadRecipe = async function(newRecipe) {
   const ingredients = object.entries(newRecipe)
 }
 */
+// then we want to filter this array
+// we only want the properties that are called ingredient one through six
+/*
+export const uploadRecipe = async function(newRecipe) {
+  const ingredients = object.entries(newRecipe).filter()
+}
+*/
