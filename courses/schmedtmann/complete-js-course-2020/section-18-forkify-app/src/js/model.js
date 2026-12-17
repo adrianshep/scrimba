@@ -116,5 +116,5 @@ const clearBookmarks = function() {
 clearBookmarks();
 
 export const uploadRecipe = async function(newRecipe) {
-  const ingredients = object.entries(newRecipe)
+  const ingredients = object.entries(newRecipe).filter()
 }
