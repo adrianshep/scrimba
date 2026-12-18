@@ -6216,3 +6216,9 @@ export const uploadRecipe = async function(newRecipe) {
   const ingredients = object.entries(newRecipe).filter()
 }
 */
+// we need to call this function in the controller:
+/*
+const controlAddRecipe = function (newRecipe) {
+  model.uploadRecipe(newRecipe);
+};
+*/
