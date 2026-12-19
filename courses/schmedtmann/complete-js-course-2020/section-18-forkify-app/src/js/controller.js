@@ -6222,3 +6222,11 @@ const controlAddRecipe = function (newRecipe) {
   model.uploadRecipe(newRecipe);
 };
 */
+// filtering entries, we only want those where the first element fo the array starts with "ingredient"
+// and the send element shouldn't be an empty string ("")
+// so the condition we need to add or the filter is:
+/*
+  const ingredients = object.entries(newRecipe).filter(
+    entry => entry[0].startsWith('ingredient') && entry[1] !== ''
+  );
+*/
