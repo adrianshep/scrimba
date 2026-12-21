@@ -6230,3 +6230,10 @@ const controlAddRecipe = function (newRecipe) {
     entry => entry[0].startsWith('ingredient') && entry[1] !== ''
   );
 */
+// now we take the data out of the string and put it into an object
+// or that, we use the map method
+/*
+  const ingredients = object.entries(newRecipe).filter(
+    entry => entry[0].startsWith('ingredient') && entry[1] !== ''
+  ).map(ing => {});
+*/
