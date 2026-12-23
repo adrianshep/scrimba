@@ -6224,16 +6224,24 @@ const controlAddRecipe = function (newRecipe) {
 */
 // filtering entries, we only want those where the first element fo the array starts with "ingredient"
 // and the send element shouldn't be an empty string ("")
-// so the condition we need to add or the filter is:
+// so the condition we need to add for the filter is:
 /*
   const ingredients = object.entries(newRecipe).filter(
     entry => entry[0].startsWith('ingredient') && entry[1] !== ''
   );
 */
 // now we take the data out of the string and put it into an object
-// or that, we use the map method
+// for that, we use the map method
 /*
   const ingredients = object.entries(newRecipe).filter(
     entry => entry[0].startsWith('ingredient') && entry[1] !== ''
   ).map(ing => {});
+*/
+// now we'll take each ingredient and split it by the comma
+/*
+  const ingredients = object.entries(newRecipe).filter(
+    entry => entry[0].startsWith('ingredient') && entry[1] !== ''
+  ).map(ing => {
+      ing.split(',')
+    });
 */
