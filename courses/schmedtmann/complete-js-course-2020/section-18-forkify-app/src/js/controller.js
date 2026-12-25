@@ -6245,3 +6245,12 @@ const controlAddRecipe = function (newRecipe) {
       ing.split(',')
     });
 */
+// let's make sure we remove any white space here using .replace
+// we'll replace all the spaces with an empty string
+/*
+  const ingredients = object.entries(newRecipe).filter(
+    entry => entry[0].startsWith('ingredient') && entry[1] !== ''
+  ).map(ing => {
+      ing.replaceAll(' ', '').split(',')
+    });
+*/
