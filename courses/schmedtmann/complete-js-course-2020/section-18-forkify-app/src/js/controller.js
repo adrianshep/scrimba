@@ -6254,3 +6254,12 @@ const controlAddRecipe = function (newRecipe) {
       ing.replaceAll(' ', '').split(',')
     });
 */
+// this should now return an array of three elements
+// let's deconstruct that array:
+/*
+  const ingredients = object.entries(newRecipe).filter(
+    entry => entry[0].startsWith('ingredient') && entry[1] !== ''
+  ).map(ing => {
+      const [quantity, unit, description] = ing.replaceAll(' ', '').split(',')
+    });
+*/
