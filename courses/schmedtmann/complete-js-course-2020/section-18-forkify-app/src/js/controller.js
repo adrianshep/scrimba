@@ -6263,3 +6263,14 @@ const controlAddRecipe = function (newRecipe) {
       const [quantity, unit, description] = ing.replaceAll(' ', '').split(',')
     });
 */
+// when there is no quantity value, we want it to be null, otherwise, it's a number
+// currently, we still have strings
+// we'll use the ternary operator
+// if there's a quantity, convert that value to a number
+// if not, that is, when quantity is an empty string, we return null
+/*
+      const [quantity, unit, description] = ing[1]
+        .replaceAll(' ', '')
+        .split(',');
+      return { quantity: quantity ? +quantity : null, unit, description };
+*/
