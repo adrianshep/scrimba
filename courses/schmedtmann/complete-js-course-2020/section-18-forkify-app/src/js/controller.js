@@ -6274,3 +6274,18 @@ const controlAddRecipe = function (newRecipe) {
         .split(',');
       return { quantity: quantity ? +quantity : null, unit, description };
 */
+// our format should always contain quantity, unit, description
+// when we split the string, we want to have three parts
+// to convert this to code, we want to create an ingredients array const:
+/*
+  const ingredients = object.entries(newRecipe).filter(
+    entry => entry[0].startsWith('ingredient') && entry[1] !== ''
+  ).map(ing => {
+      const ingArr = ing[1]
+        .replaceAll(' ', '')
+        .split(',');
+      const [quantity, unit, description] = ingArr
+
+      return { quantity: quantity ? +quantity : null, unit, description };
+    });
+*/
