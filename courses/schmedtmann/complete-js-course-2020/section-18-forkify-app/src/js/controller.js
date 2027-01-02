@@ -6289,3 +6289,11 @@ const controlAddRecipe = function (newRecipe) {
       return { quantity: quantity ? +quantity : null, unit, description };
     });
 */
+// let's test whether the array has the length of three and, if it doesn't, create a new error and exit the function:
+/*
+      const ingArr = ing[1].replaceAll(' ', '').split(',');
+      if (ingArr.length !== 3)
+        throw new Error('Wrong ingredient format! Please use the correct format :)');
+
+      const [quantity, unit, description] = ingArr;
+*/
